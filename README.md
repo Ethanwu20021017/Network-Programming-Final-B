@@ -76,8 +76,6 @@ final_B.c
 
 這裡的 SSID 和 password 是 Arduino 建立 AP 時使用的網路名稱與密碼。電腦需要連上這個 AP，才能和 Arduino 在同一個區域網路中通訊。
 
-> 注意：如果要把專案放到 GitHub，建議不要上傳真正的 `arduino_secrets.h`，避免 WiFi 密碼外洩。可以改成提供一個 `arduino_secrets_example.h` 作為範例。
-
 ### `final_B.c`
 
 這是電腦端的 C 語言 HTTP Server，負責：
