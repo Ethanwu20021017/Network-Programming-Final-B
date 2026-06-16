@@ -43,16 +43,18 @@ Server 將資料寫入 weather_data.csv
 
 ## 三、檔案結構
 
-本專案的檔案結構如下：
+本專案主要包含 Arduino 端程式與電腦端 C Server 程式。實際檔案結構如下：
 
 ```text
 Final_B/
 ├── Final_B.ino
-├── arduino_secrets.h
-└── final_B.c
+└── arduino_secrets.h
+final_B.c
 ```
 
-### `Final_B.ino`
+其中 `Final_B/` 資料夾內放的是 Arduino 相關程式，而 `final_B.c` 則是電腦端執行的 C 語言 Server 程式。
+
+### `Final_B/Final_B.ino`
 
 這是 Arduino 端的主要程式，負責：
 
@@ -63,7 +65,7 @@ Final_B/
 * 在 LED Matrix 上顯示溫度與濕度。
 * 使用圖示顯示目前傳送成功或失敗。
 
-### `arduino_secrets.h`
+### `Final_B/arduino_secrets.h`
 
 這個檔案用來存放 Arduino AP 的 SSID 與密碼：
 
@@ -1033,5 +1035,6 @@ const char SERVER_IP[] = "192.168.4.2";
 ```
 
 因此電腦上需要存在 `F:\M12\N\` 這個資料夾。如果資料夾不存在，Server 可能無法建立 CSV。若要放到其他電腦執行，可以修改這個路徑。
+
 
 ---
